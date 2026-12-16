@@ -31,6 +31,7 @@ Também tenho experiência com suporte técnico, infraestrutura, manutenção
 de computadores e atendimento ao público. Gosto de conectar
 desenvolvimento de software e resolução de problemas reais, criando
 ferramentas práticas para negócios e operações.
+
 https://portifolio.techdevs.com.br/
 ------------------------------------------------------------------------
 
