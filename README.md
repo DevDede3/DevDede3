@@ -11,7 +11,7 @@ Developer</figcaption>
 **Desenvolvedor de Sistemas · Fundador da TechDevs · Graduando em
 Engenharia de Software**
 
-[![GitHub](https://img.shields.io/badge/GitHub-SEU_USUARIO-181717?style=for-the-badge&logo=github)](https://github.com/DevDede3)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5594991430595)
 [![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kanohauzumaki@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/andré-ricardo-cardoso-aguiar-72b8ab2b6/)
 
@@ -144,29 +144,6 @@ Incluirei links para repositórios públicos conforme os projetos forem
 publicados.*
 
 ------------------------------------------------------------------------
-
-## 06 — ESTATÍSTICAS DO GITHUB
-
-<figure>
-<img
-src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9&amp;icon_color=e51f35&amp;include_all_commits=true"
-alt="GitHub Stats" />
-<figcaption aria-hidden="true">GitHub Stats</figcaption>
-</figure>
-
-<figure>
-<img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9"
-alt="Top Languages" />
-<figcaption aria-hidden="true">Top Languages</figcaption>
-</figure>
-
-<figure>
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=e51f35&amp;point=ffffff&amp;area=true&amp;hide_border=true"
-alt="GitHub Activity Graph" />
-<figcaption aria-hidden="true">GitHub Activity Graph</figcaption>
-</figure>
 
 ------------------------------------------------------------------------
 
