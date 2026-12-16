@@ -5,7 +5,7 @@ alt="André Ricardo — Desenvolvedor de Sistemas" />
 <figcaption aria-hidden="true">André Ricardo — Desenvolvedor de Sistemas</figcaption>
 </figure>
 
-# Olá, eu sou André Ricardo Cardoso Aguiar 👋
+# Olá, eu sou André Ricardo Cardoso Aguiar(Dedev)
 
 **Desenvolvedor de Sistemas · Fundador da TechDevs · Graduando em
 Engenharia de Software**
@@ -150,4 +150,4 @@ publicados.*
 
 **Desenvolvimento · Automação · Infraestrutura · Suporte**
 
-*Obrigado por visitar meu perfil. Vamos construir algo útil!* 🚀
+*Obrigado por visitar meu perfil. Vamos construir algo útil!* 
