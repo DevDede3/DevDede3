@@ -1,6 +1,6 @@
 <figure>
 <img
-src="download.jpg"
+src="BIBLE PC WALLPAPER.jpg"
 alt="God's Plan" />
 <figcaption aria-hidden="true">God's Plan</figcaption>
 </figure>
