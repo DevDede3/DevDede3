@@ -1,8 +1,8 @@
 <figure>
 <img
-src="BIBLE PC WALLPAPER.jpg"
+src="download.jpg"
 alt="God's Plan" />
-<figcaption aria-hidden="true">God's Plan</figcaption>
+<figcaption aria-hidden="true"></figcaption>
 </figure>
 
 # Olá, eu sou André Ricardo Cardoso Aguiar 👋
