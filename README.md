@@ -1,9 +1,8 @@
 <figure>
 <img
-src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:111111,100:292929&amp;height=170&amp;section=header&amp;text=ANDR%C3%89%20RICARDO&amp;fontSize=42&amp;fontColor=ffffff&amp;fontAlignY=42&amp;desc=SOFTWARE%20ENGINEERING%20%7C%20WEB%20%7C%20AUTOMATION%20%7C%20IT&amp;descSize=13&amp;descAlignY=68"
-alt="André Ricardo — Software Developer" />
-<figcaption aria-hidden="true">André Ricardo — Software
-Developer</figcaption>
+src="download.jpg"
+alt="God's Plan" />
+<figcaption aria-hidden="true">God's Plan</figcaption>
 </figure>
 
 # Olá, eu sou André Ricardo Cardoso Aguiar 👋
